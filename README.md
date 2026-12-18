@@ -1,4 +1,6 @@
 ![ParrotPlot — Pen plotting with your 3D printer](assets/ParrotPlot.png)
+[![Launch ParrotPlot](https://img.shields.io/badge/▶_Launch_ParrotPlot-E57438?style=for-the-badge)](https://midoriomu.github.io/ParrotPlot/)
+[![Download](https://img.shields.io/badge/↓_Download-454950?style=for-the-badge)](https://github.com/MidoriOmu/ParrotPlot/releases/latest)
 
 # ParrotPlot
 
