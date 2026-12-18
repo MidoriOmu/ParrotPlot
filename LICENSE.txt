@@ -1,0 +1,39 @@
+ParrotPlot 6.1.0 | Usage and redistribution
+
+Everyone may use, copy and share this edition of ParrotPlot free of
+charge, including for commercial purposes. The accompanying Alpine Sun
+sample may also be plotted and the resulting drawings shared.
+
+When redistributing this edition, include its notices and the accompanying
+ParrotPlot_Image_Decoder_Sources.zip. Keep the archive alongside index.html
+when hosting the app so that the download in the About dialog works.
+
+Third-party software and fonts retain their own licenses. See
+THIRD_PARTY_NOTICES.txt and the source archive. Nothing in these terms
+limits rights under the applicable third-party licenses, including the
+right to modify or replace LGPL components and to reverse engineer for
+debugging those modifications.
+
+This notice does not grant additional rights to other people's images,
+fonts or projects. Check generated machine instructions before use.
+
+---
+
+ParrotPlot 6.1.0 | Nutzung und Weitergabe
+
+Alle dürfen diese Ausgabe von ParrotPlot kostenlos nutzen, kopieren und
+weitergeben, auch für gewerbliche Zwecke. Das Beispielmotiv Alpine Sun
+darf ebenfalls geplottet werden. Die Zeichnungen dürfen weitergegeben werden.
+
+Gib die Hinweise und ParrotPlot_Image_Decoder_Sources.zip zusammen mit
+dieser Ausgabe weiter. Lege das Archiv beim Hosting neben index.html ab,
+damit der Download im Informationsfenster funktioniert.
+
+Für Software und Schriften Dritter gelten die jeweiligen Lizenzen in
+THIRD_PARTY_NOTICES.txt und im Quellpaket. Diese Erklärung beschränkt
+keine Rechte aus diesen Lizenzen. Das gilt auch für das Ändern und
+Ersetzen von LGPL-Komponenten und das Reverse Engineering zur Fehlersuche
+bei solchen Änderungen.
+
+Diese Erklärung räumt keine zusätzlichen Rechte an fremden Bildern,
+Schriften oder Projekten ein. Prüfe erzeugte Maschinenbefehle vor dem Einsatz.
